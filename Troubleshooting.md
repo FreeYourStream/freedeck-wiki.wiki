@@ -1,6 +1,6 @@
 # Troubleshooting guide
 
-### Only white screens
+### The screens are white
 That's a good sign. This means your displays are being initialized and are working but the FreeDeck could not read the config file.
 Make sure that:
 - the config is on your SD-Card
