@@ -1,0 +1,24 @@
+# What components do I need?
+The components that are needed for the Freedeck are depending on what variant of the Freedeck you're building.
+
+## Freedeck Through Hole Variant (Advised to starters in soldering)
+This is the easiest version of the Freedeck to solder. The things that needs to be soldered on are all modules that are easy to get on various sites, such as Amazon, Ebay or AliExpress. Here is a list of the components that you will need
+* PCB or Perfboard
+* Arduino Pro Micro (32u4, 16MHz, 5V variant)
+* 2x 4051 Multiplexers (From the 74-TTL logic range)
+* 6x SSD1306 0.96" OLED
+* 6x 3x4x2 SMD button
+* SPI-SD card reader (Micro-SD form factor)
+
+## Freedeck Surface Mount Device Variant (Only advised to advanced solderers)
+With the SMD variant of Freedeck you need a bit more soldering skills. Except for the screens everything is directly soldered to the PCB itself and there are no modules on it anymore. The components of this variant can be found inside of the BOM (See the [repository](https://github.com/FreeYourStream/freedeck-hardware/tree/master/3x2/SurfaceMount))
+
+## PCB
+In order to order the PCB you have to upload the design to the manufacturer. We do have good experiences with (JLCPCB)[https://jlcpcb.com/] (We are not affiliated with JLCPCB, nor getting anything in return for this recommandation. We do this because we have lots of good experience with them)
+
+There are alternatives like EuroCircuit, Seeedstudio and many more, if you have one that is not listed here that is really good, let us know on [Discord](https://discord.gg/sEt2Rrd) so we can add them here
+
+## Gerber file
+If you want the PCB made by us, you can download the Gerberfiles [here](https://github.com/FreeYourStream/freedeck-hardware/blob/master/3x2/ThroughHole/Gerber_FreeDeck%20Rev%201.2.zip). Just upload the whole zip, do not unpack it!
+
+If you are not sure if you have got the right components, just ask us on [Discord](https://discord.gg/sEt2Rrd)
