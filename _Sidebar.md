@@ -6,3 +6,4 @@
 - [Cases](https://github.com/FreeYourStream/freedeck-wiki/wiki/Cases)
 ### Help
 - [Troubleshooting](https://github.com/FreeYourStream/freedeck-wiki/wiki/Troubleshooting)
+- [Discord](https://discord.gg/sEt2Rrd)
