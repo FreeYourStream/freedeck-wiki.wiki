@@ -1,0 +1,46 @@
+After everything arrived the most fun part of the project can begin. This will explain the Through Hole Design, for all of you doing SMD, we don't think you need a guide on how to assemble your Freedeck
+
+Picture with details on how to do everything will follow later.
+
+# Step 1 Soldering the SMD buttons
+We start with the hardest part of this build. Soldering the SMD buttons on to the PCB. 
+
+Start with your blank PCB
+![The blank PCB](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/emptyPcb.jpeg)
+
+Pre-tin the pads (those silver shiny parts) labeled beneath the SWx parts.
+Grab the button with a pair of tweezers as shown below.
+![How to pick up the buttons](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/pickupButton.jpeg)
+
+Now heat the pin of the button, and solder it to the PCB.
+Repeat this 6 times with all the buttons.
+
+The result should look something like this.
+![Result after step 1](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedAllButtons.jpeg)
+
+# Step 2: Solder the SD card reader
+
+The SD card reader often comes with the headers bend 90 degrees. For use on the freedeck you should bend them back so they fit easily on the PCB. The reader should be on the side the buttons are not on!
+
+Once you've placed the SD card, you can solder them. Do not use too much tin on those pins. The groundplane might be a bit harder to solder since it needs more time to warm up. Keep this in mind when soldering to give this pin some more time to flow.
+
+The result should look like this:
+![Result after soldering the SD reader](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderSD.jpeg)
+
+The pins should be trimmed, otherwise the screens wont fit. Try to cut it as close to the soldering joints as possible.
+![clipped pins of the SD card](https://github.com/FreeYourStream/freedeck-wiki/blob/main/images/clippedSD.jpeg)
+
+# Step 3: Soldering the multiplexers
+(If you are uncertain about this step, you can also use IC-Sockets to solder, and mount the IC's in there)
+
+The IC's should be soldered in the right orientation. If not, they wont work and you have the risk of blowing the multiplexers.
+![How to position the multiplexers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/positionMultiplexers.jpeg)
+On the multiplexers there is a little cut out on one of the ends. This should correpond with the chipout on the PCB layout.
+
+Carefully turn around the PCB, and solder the multiplexers. Cut the access parts of the pins.
+
+# Step 4: Soldering the arduino headers
+
+# Step 5: Soldering the Oleds
+
+# Step 6: Soldering the arduino
