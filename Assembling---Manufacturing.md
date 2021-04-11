@@ -38,9 +38,22 @@ The IC's should be soldered in the right orientation. If not, they wont work and
 On the multiplexers there is a little cut out on one of the ends. This should correpond with the chipout on the PCB layout.
 
 Carefully turn around the PCB, and solder the multiplexers. Cut the access parts of the pins.
+The result shoud look like this:
+![soldered multiplexers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedMultiplexers.jpeg)
 
 # Step 4: Soldering the arduino headers
+In step 4 we only solder the headers of the arduino to the PCB. Do not solder the arduino on to the PCB yet. Otherwise you can't solder the oleds in the next step.
+
+The result:
+![Solder headers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedHeaders.jpeg)
 
 # Step 5: Soldering the Oleds
+If you want the freedeck enclosed with a self printed 3D enclosure, you should trim the header on top of the oleds so its flush with the top of the screen.
+
+Then solder the screens to the PCB. Again, be careful with heating the headers. Oled screens are not heat resistant.
 
 # Step 6: Soldering the arduino
+
+After all the screens are soldered on, you can solder the arduino on to the headers.
+
+Next steps [Click here](https://github.com/FreeYourStream/freedeck-wiki/wiki/Flashing-the-Firmware-(Arduino))
