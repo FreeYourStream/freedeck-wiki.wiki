@@ -56,4 +56,5 @@ Then solder the screens to the PCB. Again, be careful with heating the headers. 
 
 After all the screens are soldered on, you can solder the arduino on to the headers.
 
-Next steps [Click here](https://github.com/FreeYourStream/freedeck-wiki/wiki/Flashing-the-Firmware-(Arduino))
+# Next step
+[Click here](https://github.com/FreeYourStream/freedeck-wiki/wiki/Flashing-the-Firmware-(Arduino)) 
