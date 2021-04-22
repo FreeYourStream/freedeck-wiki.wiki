@@ -30,10 +30,11 @@ Grab the button with a pair of tweezers as shown below.
 ![How to pick up the buttons](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/pickupButton.jpeg)
 
 Now heat the pin of the button, and solder it to the PCB.
-Repeat this 6 times with all the buttons.
+![Soldering 1 button](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step2a_solderButton.jpg)
 
+Repeat this 6 times with all the buttons.
 The result should look something like this.
-![Result after step 1](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedAllButtons.jpeg)
+![Result after step 1](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step2b_finishedState.jpg)
 
 # Step 3: Solder the SD card reader
 
