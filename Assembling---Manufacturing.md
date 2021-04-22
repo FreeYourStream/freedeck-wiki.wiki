@@ -82,13 +82,23 @@ Cut the access parts of the pins. The result shoud look like this:
 # Step 5: Soldering the arduino headers
 In step 5 we only solder the headers of the arduino to the PCB. Do not solder the arduino on to the PCB yet. Otherwise you can't solder the oleds in the next step.
 
+Place the headers in the footprint
+![](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step5a_arduinoPins.jpg)
+
+Then solder one pin on both headers and place the arduino on it. Make sure it fits, if not, adjust the pins.
+![](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step5c_solderTip.jpg)
+
 The result:
 ![Solder headers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedHeaders.jpeg)
 
 # Step 6: Soldering the Oleds
 If you want the freedeck enclosed with a self printed 3D enclosure, you should trim the header on top of the oleds so its flush with the top of the screen.
 
-Then solder the screens to the PCB. Again, be careful with heating the headers. Oled screens are not heat resistant.
+To solder them, do it one by one. Solder 1 pin of the connector, heat it, and adjust. The best result you can get is when they are all aligned nicely (also the best look inside of a enclosure).
+
+![](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step6b_align.jpg)
+
+Onces you're happy with it, solder the rest of the pins
 
 # Step 7: Soldering the arduino
 
