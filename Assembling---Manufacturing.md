@@ -2,7 +2,24 @@ After everything arrived the most fun part of the project can begin. This will e
 
 Picture with details on how to do everything will follow later.
 
-# Step 1 Soldering the SMD buttons
+# Step 1: Gathering components
+
+Onces everything has arrived it's handy to gather everything so you don't have to search for it later. 
+Needed tools:
+ - Soldering iron
+ - Tin
+ - Cutting tool
+
+Tools that mighty be useful during assambling
+ - Soldering wick or Desoldering pump
+ - Helping hands (PCB holder)
+ - Tape
+ - A screen with this wiki
+
+![Components](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step1_gatherComponents.jpg)
+
+# Step 2: Soldering the SMD buttons
+
 We start with the hardest part of this build. Soldering the SMD buttons on to the PCB. 
 
 Start with your blank PCB
@@ -18,7 +35,7 @@ Repeat this 6 times with all the buttons.
 The result should look something like this.
 ![Result after step 1](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedAllButtons.jpeg)
 
-# Step 2: Solder the SD card reader
+# Step 3: Solder the SD card reader
 
 The SD card reader often comes with the headers bend 90 degrees. For use on the freedeck you should bend them back so they fit easily on the PCB. The reader should be on the side the buttons are not on!
 
@@ -30,7 +47,7 @@ The result should look like this:
 The pins should be trimmed, otherwise the screens wont fit. Try to cut it as close to the soldering joints as possible.
 ![clipped pins of the SD card](https://github.com/FreeYourStream/freedeck-wiki/blob/main/images/clippedSD.jpeg)
 
-# Step 3: Soldering the multiplexers
+# Step 4: Soldering the multiplexers
 (If you are uncertain about this step, you can also use IC-Sockets to solder, and mount the IC's in there)
 
 The IC's should be soldered in the right orientation. If not, they wont work and you have the risk of blowing the multiplexers.
@@ -41,18 +58,18 @@ Carefully turn around the PCB, and solder the multiplexers. Cut the access parts
 The result shoud look like this:
 ![soldered multiplexers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedMultiplexers.jpeg)
 
-# Step 4: Soldering the arduino headers
-In step 4 we only solder the headers of the arduino to the PCB. Do not solder the arduino on to the PCB yet. Otherwise you can't solder the oleds in the next step.
+# Step 5: Soldering the arduino headers
+In step 5 we only solder the headers of the arduino to the PCB. Do not solder the arduino on to the PCB yet. Otherwise you can't solder the oleds in the next step.
 
 The result:
 ![Solder headers](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/solderedHeaders.jpeg)
 
-# Step 5: Soldering the Oleds
+# Step 6: Soldering the Oleds
 If you want the freedeck enclosed with a self printed 3D enclosure, you should trim the header on top of the oleds so its flush with the top of the screen.
 
 Then solder the screens to the PCB. Again, be careful with heating the headers. Oled screens are not heat resistant.
 
-# Step 6: Soldering the arduino
+# Step 7: Soldering the arduino
 
 After all the screens are soldered on, you can solder the arduino on to the headers.
 
