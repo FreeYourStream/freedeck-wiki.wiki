@@ -9,3 +9,6 @@ Make sure that:
 
 ### The screens show a teared image of what they are supposed to show
 That means everything is probably working fine and you just need to adjust the IMG_CACHE_SIZE in the [settings.h](https://github.com/FreeYourStream/freedeck-ino/blob/8f99d6cd5caebf263f4c37d104fbd2da7eac4352/app/settings.h#L16)
+
+### My arduino is getting hot
+This can sign that you have a short somewhere on your board, or that the screens are not compatible with the default PCB.
