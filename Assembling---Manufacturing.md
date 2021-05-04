@@ -102,6 +102,8 @@ Onces you're happy with it, solder the rest of the pins
 
 # Step 7: Soldering the arduino
 
+Not that quick! Please check first for shorts! If there are any, resolve them first! A short will heat up the micro and can kill it. Be warned
+
 After all the screens are soldered on, you can solder the arduino on to the headers.
 
 # Next step
