@@ -4,11 +4,11 @@ For an nice enclosure for the Freedeck there are a couple pre made CAD files tha
 
 - https://www.thingiverse.com/thing:4511644 Through Hole 3x2 Case(By AdamWelch)
 - https://www.thingiverse.com/thing:4566274 Through Hole 3x2 Case Screwless (By Thijseigenwijs)
-- https://www.thingiverse.com/thing:4849163 Freedeck case Though Hole 3x2 Case (By Arnold / Haardt)
 
 ### PCB Revision 1.1
 
 - https://www.thingiverse.com/thing:4832414 Through Hole 3x2 Case with and without screws (By Thijs / Thijseigenwijs)
+- https://www.thingiverse.com/thing:4849163 Freedeck case Though Hole 3x2 Case (By Arnold / Haardt)
 
 ### PCB Revision 1.2
 
