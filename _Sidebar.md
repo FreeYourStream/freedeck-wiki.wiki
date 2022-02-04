@@ -7,5 +7,6 @@
 - [Creating a config](https://github.com/FreeYourStream/freedeck-configurator#usage)
 - [Cases](https://github.com/FreeYourStream/freedeck-wiki/wiki/Cases)
 ### Help
+- [Tips](https://github.com/FreeYourStream/freedeck-wiki/wiki/Tips)
 - [Troubleshooting](https://github.com/FreeYourStream/freedeck-wiki/wiki/Troubleshooting)
 - [Discord](https://discord.gg/sEt2Rrd)
