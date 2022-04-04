@@ -6,7 +6,7 @@
 - Under `Ports` select the Arduino
 
 ### Installing the Libraries
-- Go to `Tools -> Mange Libraries`
+- Go to `Tools -> Manage Libraries`
 - Search for `sdfat` and install the newest **1.x.x** version. Version 2 or newer won't work
 - Search for `hid-project` and install the newest `2.x.x` version.
 
