@@ -64,6 +64,11 @@ Cut the pins as close to the solder joints as possible. If you don't cut them yo
 ![clipped pins of the SD card](https://raw.githubusercontent.com/FreeYourStream/freedeck-wiki/main/images/assembly/step3i_finishedState.jpg)
 
 # Step 4: Soldering the multiplexers
+```diff
+! WARNING for PI PICO check pcb markings for orientation
+! The multiplexers are rotated 180° on the freedeck-pico compared to the freedeck-micro. (thx @IAmOrion)
+```
+
 (If you are uncertain about this step, you can also use IC-Sockets to solder, and mount the IC's in there)
 
 The IC's should be soldered in the right orientation. If not, they wont work and you have the risk of blowing the multiplexers.
