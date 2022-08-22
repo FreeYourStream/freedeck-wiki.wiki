@@ -6,7 +6,7 @@ This is the easiest version of the Freedeck to solder. If you want to support ou
 * PCB or Perfboard
 * Arduino Pro Micro (32u4, 16MHz, 5V variant) or Raspberry Pi Pico
 * 2x 4051 Multiplexers (From the 74-TTL logic range)
-* 6x SSD1306 0.96" OLED (Pin order: GND VCC SCL SDA, very important when you use our PCBS, thx @tedcook94)
+* 6x SSD1306 0.96" OLED (Pin order: GND VCC SCL SDA, very important when you use our PCBs, thx @tedcook94)
 * 6x 3x4x2 SMD button
 * SPI-SD card reader (Micro-SD form factor)
 
