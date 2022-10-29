@@ -1,5 +1,7 @@
 # Troubleshooting guide
 
+## If you are not a soldering pro, please read [this](https://www.pcbgogo.com/Article/Avoid_10_Common_PCB_Hand_Soldering_Problems.html) before continuing :)
+
 ### The screens are white
 That's a good sign. This means your displays are being initialized and are working but the FreeDeck could not read the config file.
 Make sure that:
