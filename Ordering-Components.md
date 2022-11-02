@@ -1,3 +1,5 @@
+# [Buy our complete kit for best experience](https://www.ebay.com/sch/freeyourstream/m.html)
+
 # What components do I need?
 The components that are needed for the Freedeck are depending on what variant of the Freedeck you're building.
 
@@ -14,7 +16,8 @@ This is the easiest version of the Freedeck to solder. If you want to support ou
 With the SMD variant of Freedeck you need a bit more soldering skills. Except for the screens everything is directly soldered to the PCB itself and there are no modules on it anymore. The components of this variant can be found inside of the BOM (See the [repository](https://github.com/FreeYourStream/freedeck-hardware/tree/master/3x2/SurfaceMount))
 
 ## PCB
-In order to order the PCB you have to upload the design to the manufacturer. We do have good experiences with (JLCPCB)[https://jlcpcb.com/] (We are not affiliated with JLCPCB, nor getting anything in return for this recommandation. We do this because we have lots of good experience with them)
+You can buy single PCBs [here](https://www.ebay.com/sch/freeyourstream/m.html).
+In order to order the PCB you have to upload the design to the manufacturer. Use our sponsored [JLCPCB](https://jlcpcb.com/) code FREEDECK05 to get 5$ off.
 
 There are alternatives like EuroCircuit, Seeedstudio and many more, if you have one that is not listed here that is really good, let us know on [Discord](https://discord.gg/sEt2Rrd) so we can add them here
 
